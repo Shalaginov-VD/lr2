@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "com.example.lr2"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.lr2"
-        minSdk = 31
-        targetSdk = 34
+        minSdk = 28
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
